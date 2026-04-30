@@ -1,0 +1,1 @@
+# Fullstack Blog Platform\n\n1. Copy .env.example to .env\n2. npm install\n3. npm run dev\n\nFeatures: JWT auth, MongoDB, EJS frontend, CRUD posts.

@@ -1,0 +1,137 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+body > * {
+  box-sizing: border-box;
+}
+
+nav {
+  background: #2b3a55;
+  padding: 1rem;
+  color: #fff;
+}
+
+nav a {
+  color: #cbd6ef;
+  text-decoration: none;
+  margin-right: 1rem;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+.container {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+h1, h2, h3 {
+  margin: 0 0 0.75rem;
+}
+
+form {
+  margin-top: 1rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+  width: 100%;
+  padding: 0.85rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccd4e0;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  background: #1f6feb;
+  color: #fff;
+  padding: 0.8rem 1.3rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:hover {
+  background: #174ebf;
+}
+
+.post-card {
+  background: #fff;
+  border: 1px solid #d9e2ef;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 6px 18px rgba(55, 84, 126, 0.08);
+}
+
+.post-card p {
+  line-height: 1.7;
+}
+
+.post-meta {
+  color: #6b7a99;
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+.comments-section {
+  background: #fff;
+  border: 1px solid #d9e2ef;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 1.5rem;
+}
+
+.comment {
+  border-bottom: 1px solid #edf2f8;
+  padding: 0.9rem 0;
+}
+
+.comment:last-child {
+  border-bottom: none;
+}
+
+footer {
+  text-align: center;
+  color: #5b6d88;
+  padding: 2rem 0;
+}
+
+.search-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.search-bar input {
+  flex: 1;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.pagination a,
+.pagination span {
+  color: #1f6feb;
+}
+
+.pagination span {
+  font-weight: 700;
+}

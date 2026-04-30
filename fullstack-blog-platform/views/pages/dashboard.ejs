@@ -1,0 +1,24 @@
+<%- include('../partials/navbar') %>
+<div class="container">
+  <h2>Posts</h2>
+  <form method="get" action="/dashboard" class="search-bar">
+    <input type="text" name="search" placeholder="Search posts" value="<%= search || '' %>" />
+    <button type="submit">Search</button>
+  </form> 
+<% posts.forEach(p => { %>
+  <div style="border: 1px solid #ccc; padding: 1rem; margin-bottom: 1rem;">
+    <h3><a href="/posts/<%= p._id %>"><%= p.title %></a></h3>
+    <p><%= p.content.length > 150 ? p.content.slice(0, 150) + '...' : p.content %></p>
+    <p>By <%= p.author.name %> | <%= p.createdAt.toLocaleDateString() %></p>
+    <p>Likes: <%= p.likes.length %> | Comments: <%= p.comments ? p.comments.length : 0 %></p>
+    <form method="post" action="/posts/<%= p._id %>/like" style="display: inline;">
+      <button type="submit"><%= p.likes.some(id => id.toString() === user.id) ? 'Unlike' : 'Like' %></button>
+    </form>
+    <% if (p.author._id.toString() === user.id) { %>
+      <form method="post" action="/posts/<%= p._id %>/delete" style="display: inline; margin-left: 0.5rem;">
+        <button type="submit">Delete</button>
+      </form>
+    <% } %>
+  </div>
+<% }) %>
+</div>
